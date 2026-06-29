@@ -1,0 +1,21 @@
+.agents/skills/patrol-tests-architecture/SKILL.md
+  s_2f16e0e318343c::t_8b41100559a1a8 1-398
+.agents/skills/patrol-tests/SKILL.md
+  s_2f16e0e318343c::t_91f9bf64a10172 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "a8e59110049abe5cf84a7dca279de9d85d36d854",
+  "prompts": {},
+  "sessions": {
+    "s_2f16e0e318343c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f1210-c2ff-7ab2-af9f-692b82c013b5",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Jason Holt <jason@jasonholtdigital.com>"
+    }
+  }
+}
